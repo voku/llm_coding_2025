@@ -15,7 +15,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        node: ['18', '22']
+        node: ['22', '26']
     steps:
       - name: Checkout
         uses: actions/checkout@v7
